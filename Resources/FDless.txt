@@ -1438,7 +1438,7 @@ local reanimate=function()
 							if replicatesignal then
 								local success,ServerBreakJoints=pcall(insGet,h,"ServerBreakJoints")
 								if success then
-									replicatesignal(ServerBreakJoints)
+									pcall(replicatesignal, ServerBreakJoints)
 								end
 							end
 						end
